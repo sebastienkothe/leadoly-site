@@ -179,6 +179,6 @@
 .cgv-doc h2{font-size:clamp(22px,2.4vw,28px);letter-spacing:-.03em;margin:36px 0 12px;line-height:1.25}
 .cgv-doc p,.cgv-doc li{font-size:16px;line-height:1.65;color:var(--body)}
 .cgv-doc p+p{margin-top:12px}
-.cgv-doc ul{margin:8px 0 16px;padding-left:1.25em}
+.cgv-doc ul,.cgv-doc ol{margin:8px 0 16px;padding-left:1.25em}
 .cgv-doc li{margin:6px 0}
 .cgv-doc strong{color:var(--ink);font-weight:650}
